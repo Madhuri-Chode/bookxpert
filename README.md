@@ -1,3 +1,31 @@
+Project Overview:
+It is a employee management portal. Admin can login using credentials and can access Dashboard page.
+In Dashboard page, he can view employees data such as ID, fullname, profile image, status, state, gender in table format.
+Admin can:
+delete any employee
+update or modify any employee
+add new employee
+sort employees by filters
+
+Tech stack used:
+React js 19
+Tailwind CSS 4
+Vite 7
+Shad cn UI
+
+Steps to run the project locally:
+Download the github repository.
+Make sure you have vite installed.
+In the command prompt, run command - npm i -> which will install the necessary libraries and packages for running the application.
+TO run the application -> run command -> npm run dev.
+these are the mock credentials :
+username : madhuri@bookxpert.com
+password : bookxpert
+
+Assumptions:
+when a user is being created for the first time, the users status is set active by default. So setting up status manually is not given to the Admin.
+While modifyng the employee, ID cannot be modified , only personal details are modified.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
